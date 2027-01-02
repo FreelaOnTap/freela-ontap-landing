@@ -1,6 +1,6 @@
 import { SITE_URL } from '../siteInfo.ts'
 
-const KNOWN_PAGE = /^\/(?:(?:privacidade|termos|suporte)|vaga\/[^/]+)?\/?$/
+const KNOWN_PAGE = /^\/(?:(?:privacidade|termos|suporte|excluir-conta)|vaga\/[^/]+)?\/?$/
 
 const NOT_FOUND_MARKDOWN = `# Página não encontrada (404)
 
