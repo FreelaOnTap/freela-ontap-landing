@@ -136,7 +136,8 @@ export function Privacidade() {
           </li>
           <li>
             Se você ativar os alertas de vagas por perto, o aplicativo usa a localização mesmo fechado, para avisar
-            quando você estiver perto de um estabelecimento com vaga. Isso também acontece só no aparelho, e você
+            quando você estiver perto de um estabelecimento com vaga e, no Android, atualizar o widget de vagas
+            próximas. Isso também acontece só no aparelho, e você
             pode desativar quando quiser.
           </li>
           <li>
