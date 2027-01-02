@@ -19,7 +19,7 @@ test('prefersMarkdown follows Accept quality and order', () => {
 })
 
 test('isKnownPage matches the client routes only', () => {
-  for (const path of ['/', '/privacidade', '/termos/', '/suporte', '/vaga/abc-123']) assert.equal(isKnownPage(path), true, path)
+  for (const path of ['/', '/privacidade', '/termos/', '/suporte', '/excluir-conta', '/vaga/abc-123']) assert.equal(isKnownPage(path), true, path)
   for (const path of ['/nope', '/privacidade/x', '/vaga', '/vaga/a/b']) assert.equal(isKnownPage(path), false, path)
 })
 
@@ -63,5 +63,5 @@ test('known pages other than home and non-GET requests pass through', async () =
 test('vercel.json rewrites the same client routes that the middleware accepts', () => {
   const { rewrites } = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8')) as { rewrites: { source: string }[] }
   const sources = rewrites.map((rewrite) => rewrite.source)
-  assert.deepEqual(sources, ['/(privacidade|termos|suporte)', '/vaga/:id'])
+  assert.deepEqual(sources, ['/(privacidade|termos|suporte|excluir-conta)', '/vaga/:id'])
 })
