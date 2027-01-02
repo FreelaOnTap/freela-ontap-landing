@@ -11,7 +11,7 @@ import {
 
 export function Termos() {
   return (
-    <LegalPage title="Termos de Uso" updatedAt="7 de outubro de 2026">
+    <LegalPage title="Termos de Uso" updatedAt="2 de janeiro de 2027">
       <LegalNotice>
         O Freela onTap é o projeto final de um squad da Apple Developer Academy (cohort S25), ainda em fase de
         desenvolvimento. Estes termos descrevem as regras de uso do site e dos aplicativos Freela onTap Freelancer
@@ -228,6 +228,10 @@ export function Termos() {
           <InternalLink to="/privacidade">Política de Privacidade</InternalLink>. Os Estabelecimentos que recebem
           dados de Freelancers pela Plataforma tratam esses dados em nome próprio e devem cumprir a Lei Geral de
           Proteção de Dados (Lei nº 13.709/2018).
+        </LegalText>
+        <LegalText>
+          Os aplicativos usam o Microsoft Clarity para entender como são usados, com gravação da navegação e
+          mascaramento das telas que mostram dados pessoais. Os detalhes estão na Política de Privacidade.
         </LegalText>
       </LegalSection>
 
