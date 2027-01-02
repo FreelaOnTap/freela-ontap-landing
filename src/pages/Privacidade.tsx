@@ -58,15 +58,15 @@ const purposes: [string, ...ReactNode[]][] = [
     'Consentimento (art. 7º, I)',
   ],
   [
-    'Entender como o site é usado, para corrigir problemas e melhorá-lo',
-    'Dados de navegação do site',
+    'Entender como o site e os aplicativos são usados, para corrigir problemas e melhorá-los',
+    'Dados de navegação do site e de uso dos aplicativos',
     'Legítimo interesse (art. 7º, IX)',
   ],
 ]
 
 export function Privacidade() {
   return (
-    <LegalPage title="Política de Privacidade" updatedAt="16 de outubro de 2026">
+    <LegalPage title="Política de Privacidade" updatedAt="2 de janeiro de 2027">
       <LegalNotice>
         O Freela onTap é o projeto final de um squad da Apple Developer Academy (cohort S25), ainda em fase de
         desenvolvimento. Nesta fase, o tratamento de dados pessoais descrito abaixo é conduzido diretamente pela
@@ -111,19 +111,45 @@ export function Privacidade() {
           <li>Mensagens trocadas no chat dos aplicativos.</li>
           <li>Avaliações dadas e recebidas.</li>
           <li>Denúncias enviadas, com o motivo e a descrição que você escrever.</li>
+          <li>
+            Compras de créditos de impulsionamento (Booster) e o uso deles. O pagamento é feito pela loja do
+            aplicativo: não recebemos os dados do seu cartão.
+          </li>
+          <li>
+            Dados de uso coletados nos aplicativos pelo Microsoft Clarity: telas visitadas, toques, rolagem,
+            gravação da navegação, modelo do aparelho, sistema e região aproximada. As telas que mostram dados
+            pessoais são mascaradas antes da captura, e não ligamos as gravações à sua conta.
+          </li>
         </LegalList>
 
         <LegalSubheading>Aparelho, notificações e localização</LegalSubheading>
         <LegalList>
           <li>
             O token de notificação push do aparelho, o identificador do aplicativo e o ambiente de envio, para
-            entregar avisos de novas mensagens. O texto da mensagem não vai na notificação.
+            entregar avisos de novas mensagens e, para Estabelecimentos, de novas candidaturas. O texto da mensagem não vai
+            na notificação.
           </li>
           <li>
             A localização do aparelho, se você permitir, para ordenar as vagas por proximidade e filtrar por
             distância. Esse cálculo é feito no próprio aparelho: não enviamos nem guardamos a sua localização nos
-            nossos servidores. Para medir a distância, o endereço do estabelecimento é convertido em coordenadas
-            pelo serviço de geocodificação da Apple.
+            nossos servidores.
+          </li>
+          <li>
+            Se você ativar os alertas de vagas por perto, o aplicativo usa a localização mesmo fechado, para avisar
+            quando você estiver perto de um estabelecimento com vaga. Isso também acontece só no aparelho, e você
+            pode desativar quando quiser.
+          </li>
+          <li>
+            Para medir distâncias, o endereço do estabelecimento é convertido em coordenadas pelo serviço de
+            geocodificação do sistema do aparelho (Apple, no iOS, e Google, no Android).
+          </li>
+          <li>
+            O CEP digitado nos cadastros, ou o estado, a cidade e a rua digitados na busca de CEP, são enviados ao
+            ViaCEP para completar o endereço.
+          </li>
+          <li>
+            Para exibir o mapa, o aplicativo baixa imagens do provedor de mapas (Apple, no iOS, e OpenFreeMap, no
+            Android), que recebe o endereço IP do aparelho e a região exibida.
           </li>
         </LegalList>
 
@@ -219,16 +245,20 @@ export function Privacidade() {
             dos aplicativos.
           </li>
           <li>
-            <strong>Apple:</strong> login com a Apple, serviço de notificações push e geocodificação de endereços.
+            <strong>Apple:</strong> login com a Apple, notificações push, geocodificação, mapas e pagamentos no iOS.
           </li>
           <li>
-            <strong>Google:</strong> login com o Google e a planilha onde fica a lista de interesse do site.
+            <strong>Google:</strong> login com o Google, notificações push (Firebase), localização, geocodificação e
+            pagamentos no Android, e a planilha onde fica a lista de interesse do site.
+          </li>
+          <li>
+            <strong>ViaCEP e OpenFreeMap:</strong> consulta de CEP e imagens do mapa no Android.
           </li>
           <li>
             <strong>Vercel:</strong> hospedagem do site.
           </li>
           <li>
-            <strong>Microsoft:</strong> análise de navegação do site, pelo Clarity.
+            <strong>Microsoft:</strong> análise de uso do site e dos aplicativos, pelo Clarity.
           </li>
         </LegalList>
         <LegalText>
@@ -262,7 +292,7 @@ export function Privacidade() {
           </li>
           <li>
             <strong>Pedido de eliminação:</strong> você pode pedir a eliminação dos seus dados pelo e-mail{' '}
-            <SupportLink />. Eliminamos ou anonimizamos o que não precisarmos manter pelos motivos acima e, se
+            <SupportLink />, como explicado em <InternalLink to="/excluir-conta">Excluir conta e dados</InternalLink>. Eliminamos ou anonimizamos o que não precisarmos manter pelos motivos acima e, se
             mantivermos algo, explicamos o motivo.
           </li>
           <li>
@@ -312,7 +342,8 @@ export function Privacidade() {
       <LegalSection title="12. Cookies e rastreamento">
         <LegalText>
           Os aplicativos não rastreiam você entre aplicativos e sites de terceiros nem exibem publicidade. O site
-          usa o Microsoft Clarity sem cookies, como descrito na seção 2, e não usa cookies de publicidade.
+          usa o Microsoft Clarity sem cookies e não usa cookies de publicidade. O Clarity também é usado nos aplicativos,
+          como descrito na seção 2.
         </LegalText>
       </LegalSection>
 
