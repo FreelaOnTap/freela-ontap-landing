@@ -34,6 +34,9 @@ export function Footer() {
           <Link to="/suporte" style={{ color: 'var(--color-link)' }}>
             Suporte
           </Link>
+          <Link to="/excluir-conta" style={{ color: 'var(--color-link)' }}>
+            Excluir conta
+          </Link>
         </nav>
 
         <div className="flex flex-col gap-2 text-sm">

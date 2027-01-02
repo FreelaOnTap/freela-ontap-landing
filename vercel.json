@@ -21,7 +21,7 @@
   ],
   "rewrites": [
     {
-      "source": "/(privacidade|termos|suporte)",
+      "source": "/(privacidade|termos|suporte|excluir-conta)",
       "destination": "/index.html"
     },
     {
